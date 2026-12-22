@@ -5,7 +5,7 @@ A Java console program that gives each student the smallest free locker that fit
 ## Run
 
 ```
-javac -d out src/*.java
+javac -d out *.java
 java -cp out Main
 java -cp out LockerTests
 ```
